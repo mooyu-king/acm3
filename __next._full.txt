@@ -1,33 +1,33 @@
 1:"$Sreact.fragment"
-2:"static/chunks/eef5c909-a711ff2d1bc319ed.js"
-3:"static/chunks/6315-ea20b390d1e9333e.js"
-4:"static/chunks/3807-9135cb9631e44afb.js"
-5:"static/chunks/app/layout-a36bce50ceb952c1.js"
-6:I[9253,["2515","$2","6315","$3","3807","$4","7177","$5"],"default"]
-7:I[174,[],""]
-8:I[7508,[],""]
-9:I[6167,["2515","$2","6315","$3","3807","$4","7177","$5"],"default"]
-a:I[7106,["2515","$2","6315","$3","3807","$4","7177","$5"],""]
-b:I[1276,["2515","$2","6315","$3","3807","$4","7177","$5"],"default"]
-c:I[919,["2515","$2","6315","$3","3807","$4","7177","$5"],"default"]
-d:I[673,["2515","$2","6315","$3","3807","$4","7177","$5"],"default"]
-f:"static/chunks/5987-66bc2e33365a2ec8.js"
-10:"static/chunks/5758-1ecdec28d246eb24.js"
-11:"static/chunks/app/page-9b72c16a3bb1d430.js"
-12:I[5843,["2515","$2","6315","$3","3807","$4","5987","$f","5758","$10","8974","$11"],"default"]
-13:I[2471,[],"OutletBoundary"]
+2:"static/chunks/7ce93ca6-59385ef78bb654f2.js"
+3:"static/chunks/417-4d98d84906c3ebe5.js"
+4:"static/chunks/6256-19b44ee97b233e78.js"
+5:"static/chunks/app/layout-ae0a767484a420bd.js"
+6:I[1596,["5136","$2","417","$3","6256","$4","7177","$5"],"default"]
+7:I[965,[],""]
+8:I[913,[],""]
+9:I[3717,["5136","$2","417","$3","6256","$4","7177","$5"],"default"]
+a:I[1269,["5136","$2","417","$3","6256","$4","7177","$5"],""]
+b:I[6754,["5136","$2","417","$3","6256","$4","7177","$5"],"default"]
+c:I[1029,["5136","$2","417","$3","6256","$4","7177","$5"],"default"]
+d:I[5724,["5136","$2","417","$3","6256","$4","7177","$5"],"default"]
+f:"static/chunks/3992-1938329300e9f18d.js"
+10:"static/chunks/8539-6c9293076f83355e.js"
+11:"static/chunks/app/page-0cf0dd4744cc5d6e.js"
+12:I[9659,["5136","$2","417","$3","6256","$4","3992","$f","8539","$10","8974","$11"],"default"]
+13:I[5624,[],"OutletBoundary"]
 14:"$Sreact.suspense"
 16:"ViewportBoundary"
-17:I[2471,[],"$16"]
+17:I[5624,[],"$16"]
 19:"MetadataBoundary"
-1a:I[2471,[],"$19"]
-1c:I[4374,[],"default",1]
+1a:I[5624,[],"$19"]
+1c:I[6775,[],"default",1]
 :HL["/_next/static/css/fa0d15ec324412cc.css","style"]
 :HL["/_next/static/css/41354855259d0641.css","style"]
 :HL["/_next/static/css/7b8cd39167767bdb.css","style"]
 e:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":[["$","$L12",null,{}],[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/7b8cd39167767bdb.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","$L13",null,{"children":["$","$14",null,{"name":"Next.MetadataOutlet","children":"$@15"}]}]]}],"p":false,"v":null}}]]
-0:{"P":null,"c":["",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/fa0d15ec324412cc.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/css/41354855259d0641.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"en","children":["$","body",null,{"children":[["$","$L6",null,{"children":[["$","$L7",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L8",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}],["$","$L9",null,{}]]}],["$","$La",null,{"src":"https://data.1back.link/js/app.js","data-api":"https://data.1back.link/api/send","data-domain":"anomalouscoffeemachine3.com","strategy":"afterInteractive"}],["$","$Lb",null,{"id":"sitewide-ad-script","src":"https://sufae.com/1/8825315a23f862386a0932beb1988f52"}],["$","$Lc",null,{}],["$","$Ld",null,{}]]}]}]]}],"p":false,"v":null},"c":"$Qe"},"h":{"r":["$","$1","h",{"children":[null,["$","$L17",null,{"children":"$L18"}],["$","$L1a",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$14",null,{"name":"Next.Metadata","children":"$L1b"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1c",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"1ZglN48M0AOhJNzhO31XS"}
+0:{"P":null,"c":["",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/fa0d15ec324412cc.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/css/41354855259d0641.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"en","children":["$","body",null,{"children":[["$","$L6",null,{"children":[["$","$L7",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L8",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}],["$","$L9",null,{}]]}],["$","$La",null,{"src":"https://data.1back.link/js/app.js","data-api":"https://data.1back.link/api/send","data-domain":"anomalouscoffeemachine3.com","strategy":"afterInteractive"}],["$","$Lb",null,{"id":"sitewide-ad-script","src":"https://sufae.com/1/8825315a23f862386a0932beb1988f52"}],["$","$Lc",null,{}],["$","$Ld",null,{}]]}]}]]}],"p":false,"v":null},"c":"$Qe"},"h":{"r":["$","$1","h",{"children":[null,["$","$L17",null,{"children":"$L18"}],["$","$L1a",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$14",null,{"name":"Next.Metadata","children":"$L1b"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1c",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"qLGRn92qJy4__SGSGI24H"}
 18:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
-1d:I[7366,[],"IconMark"]
+1d:I[3825,[],"IconMark"]
 15:null
 1b:[["$","title","0",{"children":"Anomalous Coffee Machine 3: Play Online & Guides"}],["$","meta","1",{"name":"description","content":"Play Anomalous Coffee Machine 3 free online and explore complete ACM3 guides for beginners, coffee words, money routes, transformations, and sex scene unlocks."}],["$","link","2",{"rel":"manifest","href":"/manifest.webmanifest","crossOrigin":"$undefined"}],["$","meta","3",{"name":"keywords","content":"Anomalous Coffee Machine 3,Anomalous Coffee Machine 3 online,play Anomalous Coffee Machine 3 online,Anomalous Coffee Machine 3 free,Anomalous Coffee Machine 3 browser game,Anomalous Coffee Machine 3 web demo,Anomalous Coffee Machine 3 how to play,Anomalous Coffee Machine 3 complete guide,Anomalous Coffee Machine 3 sex scene guide,Anomalous Coffee Machine 3 v0.1,ACM3 game,adult interactive fiction,anomalous coffee game,HoruBrain"}],["$","link","4",{"rel":"canonical","href":"https://anomalouscoffeemachine3.com/"}],["$","meta","5",{"property":"og:title","content":"Anomalous Coffee Machine 3: Play Online & Guides"}],["$","meta","6",{"property":"og:description","content":"Play the free browser demo and explore complete ACM3 guides covering beginner routes, coffee words, transformations, money, and sex scene unlocks."}],["$","meta","7",{"property":"og:url","content":"https://anomalouscoffeemachine3.com/"}],["$","meta","8",{"property":"og:site_name","content":"Anomalous Coffee Machine 3"}],["$","meta","9",{"property":"og:image","content":"https://anomalouscoffeemachine3.com/anomalous-coffee-machine-3-logo.webp"}],["$","meta","10",{"property":"og:image:width","content":"630"}],["$","meta","11",{"property":"og:image:height","content":"500"}],["$","meta","12",{"property":"og:image:alt","content":"Anomalous Coffee Machine 3 cover artwork featuring Horu"}],["$","meta","13",{"property":"og:type","content":"website"}],["$","meta","14",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","15",{"name":"twitter:title","content":"Anomalous Coffee Machine 3: Play Online & Guides"}],["$","meta","16",{"name":"twitter:description","content":"Play free online and explore complete ACM3 guides for coffee words, transformations, money routes, and sex scene unlocks."}],["$","meta","17",{"name":"twitter:image","content":"https://anomalouscoffeemachine3.com/anomalous-coffee-machine-3-logo.webp"}],["$","link","18",{"rel":"shortcut icon","href":"/anomalous-coffee-machine-3-cover.webp"}],["$","link","19",{"rel":"icon","href":"/anomalous-coffee-machine-3-cover.webp"}],["$","link","20",{"rel":"apple-touch-icon","href":"/anomalous-coffee-machine-3-cover.webp"}],["$","$L1d","21",{}]]

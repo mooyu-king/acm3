@@ -1,5 +1,5 @@
-const CACHE_NAME = "acm3-shell-v1";
-const CORE_ASSETS = [
+const CACHE_NAME = "acm3-shell-v1-footer-a291d4bfec";
+const CORE_ASSETS = ["/footer-games-scroll-a291d4bfec.css","/footer-games-scroll-a291d4bfec.js",
   "/",
   "/manifest.webmanifest",
   "/anomalous-coffee-machine-3-cover.webp",

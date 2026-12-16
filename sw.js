@@ -1,4 +1,4 @@
-const CACHE_NAME = "acm3-shell-v2";
+const CACHE_NAME = "acm3-shell-v3";
 const CORE_ASSETS = [
   "/",
   "/manifest.webmanifest",

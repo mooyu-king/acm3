@@ -1,4 +1,4 @@
-const CACHE_NAME = "acm3-shell-v1";
+const CACHE_NAME = "acm3-shell-v2";
 const CORE_ASSETS = [
   "/",
   "/manifest.webmanifest",
@@ -16,7 +16,7 @@ self.addEventListener("install", (event) => {
 self.addEventListener("activate", (event) => {
   event.waitUntil(
     caches.keys().then((keys) =>
-      Promise.all(keys.filter((key) => key !== CACHE_NAME).map((key) => caches.delete(key))),
+      Promise.all(keys.filter((key) => key.startsWith("acm3-shell-") && key !== CACHE_NAME).map((key) => caches.delete(key))),
     ).then(() => self.clients.claim()),
   );
 });
